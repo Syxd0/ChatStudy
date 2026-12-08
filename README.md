@@ -77,6 +77,7 @@ Client-server chat applications are foundational to real-time communication over
 ## Result:
 Developed By: Syed Najmuddin M R
 Register Number: 212225040456
+
 **server.py**
 ```
 import socket 
